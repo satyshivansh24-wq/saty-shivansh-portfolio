@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#070709"/>
+  <rect x="24" y="24" width="752" height="452" rx="14" fill="#111116" stroke="#F3F2ED" stroke-opacity="0.14" stroke-width="1.5"/>
+  <!-- Sidebar -->
+  <rect x="44" y="44" width="176" height="412" rx="10" fill="#070709" stroke="#F3F2ED" stroke-opacity="0.1"/>
+  <rect x="62" y="66" width="140" height="34" rx="8" fill="#FF4625"/>
+  <rect x="62" y="124" width="112" height="9" rx="4.5" fill="#F3F2ED" fill-opacity="0.35"/>
+  <rect x="62" y="148" width="128" height="9" rx="4.5" fill="#F3F2ED" fill-opacity="0.16"/>
+  <rect x="62" y="172" width="96" height="9" rx="4.5" fill="#F3F2ED" fill-opacity="0.16"/>
+  <rect x="62" y="196" width="118" height="9" rx="4.5" fill="#F3F2ED" fill-opacity="0.16"/>
+  <!-- Stream Window -->
+  <rect x="238" y="44" width="518" height="412" rx="10" fill="#070709" stroke="#F3F2ED" stroke-opacity="0.1"/>
+  <rect x="434" y="76" width="298" height="52" rx="12" fill="#F3F2ED"/>
+  <rect x="458" y="97" width="210" height="10" rx="5" fill="#070709"/>
+  <!-- Assistant Response -->
+  <circle cx="276" cy="176" r="16" fill="#FF4625"/>
+  <path d="M276 167 L278.5 173.5 L285 176 L278.5 178.5 L276 185 L273.5 178.5 L267 176 L273.5 173.5 Z" fill="#070709"/>
+  <rect x="308" y="156" width="402" height="142" rx="12" fill="#111116" stroke="#F3F2ED" stroke-opacity="0.14"/>
+  <rect x="330" y="178" width="320" height="9" rx="4.5" fill="#F3F2ED" fill-opacity="0.8"/>
+  <rect x="330" y="198" width="270" height="9" rx="4.5" fill="#8E8E9B"/>
+  <rect x="330" y="224" width="354" height="54" rx="8" fill="#070709" stroke="#FF4625" stroke-opacity="0.35"/>
+  <rect x="348" y="242" width="186" height="8" rx="4" fill="#F3F2ED" fill-opacity="0.7"/>
+  <rect x="348" y="258" width="122" height="8" rx="4" fill="#FF4625"/>
+  <!-- Prompt Input -->
+  <rect x="260" y="382" width="474" height="52" rx="26" fill="#111116" stroke="#F3F2ED" stroke-opacity="0.2"/>
+  <rect x="286" y="403" width="190" height="10" rx="5" fill="#8E8E9B" fill-opacity="0.6"/>
+  <circle cx="706" cy="408" r="18" fill="#FF4625"/>
+  <path d="M700 408 L712 408 M707 403 L712 408 L707 413" stroke="#070709" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

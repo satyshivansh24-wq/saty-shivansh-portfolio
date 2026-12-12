@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#070709"/>
+  <rect x="24" y="24" width="752" height="452" rx="14" fill="#111116" stroke="#F3F2ED" stroke-opacity="0.14" stroke-width="1.5"/>
+  <!-- Top HUD -->
+  <circle cx="54" cy="54" r="5" fill="#FF4625"/>
+  <circle cx="72" cy="54" r="5" fill="#F3F2ED" fill-opacity="0.25"/>
+  <circle cx="90" cy="54" r="5" fill="#F3F2ED" fill-opacity="0.25"/>
+  <rect x="610" y="44" width="136" height="20" rx="10" fill="#070709" stroke="#F3F2ED" stroke-opacity="0.18"/>
+  <!-- KPI Row -->
+  <rect x="48" y="88" width="222" height="90" rx="10" fill="#070709" stroke="#F3F2ED" stroke-opacity="0.12"/>
+  <rect x="68" y="108" width="80" height="8" rx="4" fill="#8E8E9B"/>
+  <rect x="68" y="132" width="114" height="22" rx="4" fill="#F3F2ED"/>
+  <rect x="206" y="136" width="44" height="16" rx="8" fill="#FF4625" fill-opacity="0.24"/>
+
+  <rect x="289" y="88" width="222" height="90" rx="10" fill="#070709" stroke="#FF4625" stroke-opacity="0.5"/>
+  <rect x="309" y="108" width="90" height="8" rx="4" fill="#8E8E9B"/>
+  <rect x="309" y="132" width="108" height="22" rx="4" fill="#FF4625"/>
+
+  <rect x="530" y="88" width="222" height="90" rx="10" fill="#070709" stroke="#F3F2ED" stroke-opacity="0.12"/>
+  <rect x="550" y="108" width="76" height="8" rx="4" fill="#8E8E9B"/>
+  <rect x="550" y="132" width="128" height="22" rx="4" fill="#F3F2ED"/>
+  <!-- Main Chart -->
+  <rect x="48" y="198" width="464" height="250" rx="12" fill="#070709" stroke="#F3F2ED" stroke-opacity="0.12"/>
+  <line x1="76" y1="258" x2="484" y2="258" stroke="#F3F2ED" stroke-opacity="0.08" stroke-dasharray="4 4"/>
+  <line x1="76" y1="316" x2="484" y2="316" stroke="#F3F2ED" stroke-opacity="0.08" stroke-dasharray="4 4"/>
+  <line x1="76" y1="374" x2="484" y2="374" stroke="#F3F2ED" stroke-opacity="0.08" stroke-dasharray="4 4"/>
+  <rect x="94" y="336" width="26" height="84" rx="4" fill="#F3F2ED" fill-opacity="0.18"/>
+  <rect x="146" y="298" width="26" height="122" rx="4" fill="#F3F2ED" fill-opacity="0.28"/>
+  <rect x="198" y="318" width="26" height="102" rx="4" fill="#F3F2ED" fill-opacity="0.22"/>
+  <rect x="250" y="254" width="26" height="166" rx="4" fill="#FF4625"/>
+  <rect x="302" y="280" width="26" height="140" rx="4" fill="#F3F2ED" fill-opacity="0.3"/>
+  <rect x="354" y="238" width="26" height="182" rx="4" fill="#F3F2ED"/>
+  <rect x="406" y="266" width="26" height="154" rx="4" fill="#FF4625"/>
+  <rect x="458" y="292" width="26" height="128" rx="4" fill="#F3F2ED" fill-opacity="0.24"/>
+  <path d="M107 322 L159 286 L211 304 L263 242 L315 266 L367 224 L419 252 L471 278" stroke="#FF4625" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Donut Panel -->
+  <rect x="532" y="198" width="220" height="250" rx="12" fill="#070709" stroke="#F3F2ED" stroke-opacity="0.12"/>
+  <circle cx="642" cy="302" r="56" stroke="#F3F2ED" stroke-opacity="0.12" stroke-width="16"/>
+  <path d="M642 246 A 56 56 0 0 1 698 302" stroke="#FF4625" stroke-width="16" stroke-linecap="round"/>
+  <path d="M698 302 A 56 56 0 0 1 602 342" stroke="#F3F2ED" stroke-width="16" stroke-linecap="round"/>
+  <rect x="574" y="392" width="136" height="10" rx="5" fill="#F3F2ED" fill-opacity="0.22"/>
+  <rect x="598" y="414" width="88" height="8" rx="4" fill="#FF4625" fill-opacity="0.7"/>
+</svg>

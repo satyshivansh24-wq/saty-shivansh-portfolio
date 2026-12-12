@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="dark"] {
+  --bg-canvas: #0C0C0E;
+  --bg-card: #121216;
+  --bg-panel: #18181D;
+  --text-primary: #F2F1EC;
+  --text-muted: #8E8E98;
+  --border-subtle: rgba(242, 241, 236, 0.12);
+  --border-strong: rgba(242, 241, 236, 0.24);
+  --dot-color: rgba(242, 241, 236, 0.11);
+  --accent: #FF4D1A;
+  --accent-ink: #0C0C0E;
+}
+
+[data-theme="light"] {
+  --bg-canvas: #E6E5E0;
+  --bg-card: #EFEFEA;
+  --bg-panel: #E0DFD9;
+  --text-primary: #141416;
+  --text-muted: #5A5A62;
+  --border-subtle: rgba(20, 20, 22, 0.14);
+  --border-strong: rgba(20, 20, 22, 0.28);
+  --dot-color: rgba(20, 20, 22, 0.13);
+  --accent: #FF4D1A;
+  --accent-ink: #FFFFFF;
+}
+
+@theme {
+  --color-canvas: var(--bg-canvas);
+  --color-card: var(--bg-card);
+  --color-panel: var(--bg-panel);
+  --color-ink: var(--text-primary);
+  --color-muted: var(--text-muted);
+  --color-line: var(--border-subtle);
+  --color-line-strong: var(--border-strong);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, Cambria, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    transition: background-color 0.4s ease, color 0.4s ease;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    transition: background-color 0.4s ease, color 0.4s ease;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+}
+
+/* Signature square pixel-dot grid from reference hero */
+.studio-dot-grid {
+  background-image: radial-gradient(var(--dot-color) 1.2px, transparent 1.2px);
+  background-size: 20px 20px;
+}
+
+/* Halftone overlay for previews */
+.halftone-overlay {
+  background-image: radial-gradient(var(--dot-color) 1px, transparent 0);
+  background-size: 6px 6px;
+}
+
+@media (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  body.custom-cursor-active,
+  body.custom-cursor-active a,
+  body.custom-cursor-active button,
+  body.custom-cursor-active [role="button"] {
+    cursor: none;
+  }
+}

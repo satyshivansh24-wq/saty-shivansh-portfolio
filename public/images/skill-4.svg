@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <pattern id="hatch4" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#F2F1EC" stroke-opacity="0.34" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+
+  <!-- Technical Frame & Dimension Guides -->
+  <rect x="84" y="42" width="432" height="366" stroke="#F2F1EC" stroke-opacity="0.14" stroke-dasharray="4 4" stroke-width="1"/>
+  <circle cx="300" cy="225" r="145" stroke="#F2F1EC" stroke-opacity="0.2" stroke-dasharray="6 4" stroke-width="1"/>
+  <line x1="300" y1="26" x2="300" y2="424" stroke="#F2F1EC" stroke-opacity="0.2" stroke-dasharray="10 5 2 5" stroke-width="0.9"/>
+  <line x1="68" y1="225" x2="532" y2="225" stroke="#F2F1EC" stroke-opacity="0.18" stroke-dasharray="10 5 2 5" stroke-width="0.9"/>
+
+  <!-- Left: Engraved Fountain Pen Nib (Figma & Design Handoff) -->
+  <path d="M168 326 L142 252 L168 172 L194 252 Z" fill="url(#hatch4)" stroke="#F2F1EC" stroke-width="1.5"/>
+  <line x1="168" y1="172" x2="168" y2="246" stroke="#F2F1EC" stroke-width="1.2"/>
+  <circle cx="168" cy="252" r="6" fill="#0C0C0E" stroke="#F2F1EC" stroke-width="1.4"/>
+  <rect x="148" y="326" width="40" height="18" rx="2" fill="url(#hatch4)" stroke="#F2F1EC" stroke-width="1.4"/>
+
+  <!-- Center: Git Branching & Merge Graph -->
+  <line x1="300" y1="358" x2="300" y2="112" stroke="#F2F1EC" stroke-width="2.2"/>
+  <path d="M300 318 C 300 280, 396 272, 396 226 C 396 180, 300 172, 300 132" stroke="#F2F1EC" stroke-width="1.8"/>
+  <path d="M300 278 C 300 245, 232 238, 232 198" stroke="#F2F1EC" stroke-opacity="0.7" stroke-dasharray="4 3" stroke-width="1.4"/>
+
+  <!-- Commit Nodes with Hatching -->
+  <circle cx="300" cy="342" r="11" fill="url(#hatch4)" stroke="#F2F1EC" stroke-width="1.7"/>
+  <circle cx="300" cy="225" r="12" fill="url(#hatch4)" stroke="#F2F1EC" stroke-width="1.7"/>
+  <circle cx="396" cy="226" r="11" fill="url(#hatch4)" stroke="#F2F1EC" stroke-width="1.7"/>
+  <circle cx="232" cy="198" r="9" fill="#0C0C0E" stroke="#F2F1EC" stroke-width="1.5"/>
+
+  <!-- Top: Engraved Isometric Deploy Prism (Vercel Triangle) -->
+  <polygon points="300,66 344,132 256,132" fill="url(#hatch4)" stroke="#F2F1EC" stroke-width="1.7"/>
+  <line x1="300" y1="66" x2="300" y2="132" stroke="#F2F1EC" stroke-opacity="0.55" stroke-width="1"/>
+
+  <!-- Blueprint Callout Measurement Ticks -->
+  <line x1="396" y1="226" x2="458" y2="226" stroke="#F2F1EC" stroke-opacity="0.55" stroke-width="1"/>
+  <line x1="458" y1="132" x2="458" y2="342" stroke="#F2F1EC" stroke-opacity="0.45" stroke-width="1"/>
+  <line x1="450" y1="132" x2="466" y2="132" stroke="#F2F1EC" stroke-opacity="0.55" stroke-width="1"/>
+  <line x1="450" y1="342" x2="466" y2="342" stroke="#F2F1EC" stroke-opacity="0.55" stroke-width="1"/>
+</svg>

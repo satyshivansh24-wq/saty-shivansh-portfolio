@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#0C0C0E"/>
+  <rect x="24" y="24" width="752" height="452" rx="14" fill="#121216" stroke="#F2F1EC" stroke-opacity="0.14" stroke-width="1.5"/>
+  <!-- Browser Header -->
+  <circle cx="56" cy="56" r="5" fill="#FF4D1A"/>
+  <circle cx="74" cy="56" r="5" fill="#F2F1EC" fill-opacity="0.25"/>
+  <circle cx="92" cy="56" r="5" fill="#F2F1EC" fill-opacity="0.25"/>
+  <rect x="612" y="46" width="132" height="20" rx="10" fill="#0C0C0E" stroke="#F2F1EC" stroke-opacity="0.2"/>
+  <!-- Hero Split Preview -->
+  <rect x="56" y="106" width="380" height="26" rx="6" fill="#F2F1EC"/>
+  <rect x="56" y="146" width="310" height="26" rx="6" fill="#FF4D1A"/>
+  <rect x="56" y="196" width="340" height="10" rx="5" fill="#8E8E98"/>
+  <rect x="56" y="216" width="280" height="10" rx="5" fill="#8E8E98"/>
+  <rect x="56" y="256" width="144" height="38" rx="19" fill="#FF4D1A"/>
+  <rect x="214" y="256" width="136" height="38" rx="19" fill="#0C0C0E" stroke="#F2F1EC" stroke-opacity="0.25"/>
+  <!-- Lighthouse 95+ Badges -->
+  <circle cx="100" cy="376" r="28" stroke="#FF4D1A" stroke-width="5"/>
+  <circle cx="176" cy="376" r="28" stroke="#F2F1EC" stroke-width="5"/>
+  <circle cx="252" cy="376" r="28" stroke="#F2F1EC" stroke-width="5"/>
+  <!-- Right 3D Statue Card -->
+  <rect x="478" y="96" width="266" height="346" rx="16" fill="#0C0C0E" stroke="#F2F1EC" stroke-opacity="0.14"/>
+  <circle cx="611" cy="240" r="88" stroke="#FF4D1A" stroke-opacity="0.45" stroke-dasharray="6 6" stroke-width="2"/>
+  <path d="M611 168c-22 0-38 17-38 39 0 15 7 28 18 35l2 14c-24 6-43 21-51 44h138c-8-23-27-38-51-44l2-14c11-7 18-20 18-35 0-22-16-39-38-39z" fill="#F2F1EC" fill-opacity="0.88"/>
+  <rect x="556" y="308" width="110" height="14" rx="4" fill="#FF4D1A"/>
+</svg>
